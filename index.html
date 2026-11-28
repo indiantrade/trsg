@@ -1,71 +1,402 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Stock Advisor Group – Learn Nifty, BankNifty & Options Basics</title>
-<meta name="description" content="Free educational Telegram community to learn stock market basics, Nifty, BankNifty and options concepts step by step.">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>𝗛𝗔𝗝𝗜 𝗦𝗔𝗟𝗠𝗔𝗡 𝗠𝗘𝗠𝗢𝗡 | Stock Market Price Action & Chart Analysis</title>
+    <meta name="description" content="Join HAJI SALMAN MEMON on Telegram for daily stock market chart analysis, price action learning, Nifty & BankNifty educational updates, and risk management insights.">
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            dark: '#060D1A',
+                            card: '#0D172A',
+                            border: '#1E293B',
+                            telegram: '#229ED9',
+                            telegramHover: '#1B86B9',
+                            emerald: '#10B981',
+                            gold: '#F59E0B'
+                        }
+                    },
+                    animation: {
+                        'pulse-slow': 'pulse 2.5s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                    }
+                }
+            }
+        }
+    </script>
 
-<!-- Meta Pixel Code -->
-<script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '1678941613629621');
-fbq('track', 'PageView');
-</script>
-<noscript>
-<img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1678941613629621&ev=PageView&noscript=1"/>
-</noscript>
-<!-- End Meta Pixel Code -->
-
-<style>
-:root{--bg:#0d1224;--card:#1b2236;--line:#2a3350;--text:#f3f5fa;--muted:#aab2c8;--gold:#ffd60a;--green:#22c55e;--ink:#06210f}
-*{box-sizing:border-box;margin:0}
-html{-webkit-text-size-adjust:100%}
-body{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;padding:16px 14px calc(24px + env(safe-area-inset-bottom,0px))}
-.wrap{max-width:460px;margin:0 auto;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:30px 20px}
-.pic{display:block;width:96px;height:96px;border-radius:50%;border:3px solid var(--gold);margin:0 auto 14px;object-fit:cover}
-h1{font-size:27px;line-height:1.2;color:var(--gold);text-align:center;font-weight:800}
-.tag{text-align:center;font-weight:600;font-size:14px;margin-top:6px}
-.sub{text-align:center;color:var(--muted);font-size:14px;margin:10px 0 20px}
-.btn{display:block;margin-top:20px;background:var(--green);color:var(--ink);text-align:center;text-decoration:none;font-weight:800;font-size:16px;padding:16px 12px;border-radius:14px;min-height:52px}
-.btn:active{transform:scale(.99)}
-.btn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
-.note{text-align:center;font-size:12.5px;color:var(--muted);margin:10px 0 0}
-h2{font-size:17px;margin:22px 0 6px}
-ul.l{list-style:none;padding:0}
-ul.l li{padding:8px 0 8px 30px;border-bottom:1px solid var(--line);position:relative;font-size:15px}
-ul.l li:last-child{border:0}
-ul.l li::before{content:"✓";position:absolute;left:4px;color:var(--green);font-weight:800}
-.disc{margin-top:18px;border:1px solid var(--line);border-radius:14px;padding:14px;font-size:12.5px;color:var(--muted)}
-.disc b{color:var(--text)}
-footer{text-align:center;font-size:11.5px;color:var(--muted);margin-top:16px}
-</style>
+    <!-- Meta Pixel Base Code Placeholder (Replace YOUR_PIXEL_ID when ready) -->
+    <!--
+    <script>
+        !function(f,b,e,v,n,t,s)
+        {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+        n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+        if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+        n.queue=[];t=b.createElement(e);t.async=!0;
+        t.src=v;s=b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t,s)}(window, document,'script',
+        'https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', 'YOUR_PIXEL_ID');
+        fbq('track', 'PageView');
+    </script>
+    -->
 </head>
-<body>
-<main class="wrap">
-<img class="pic" src="https://iili.io/oq0wQJn.jpg" alt="Stock Advisor Group logo" width="96" height="96" fetchpriority="high" decoding="async">
-<h1>𝑺𝑻𝑶𝑪𝑲 𝑨𝑫𝑽𝑰𝑺𝑶𝑹 𝑮𝑹𝑶𝑼𝑷 ™</h1>
-<p class="tag">Nifty • BankNifty • Options Learning</p>
-<p class="sub">Learn how the stock market works with simple lessons, chart basics and risk management, step by step.</p>
-<a class="btn" href="https://telegram.me/+foTZXwxbu7o4ZTVl" rel="noopener">Join Free Telegram Channel</a>
-<p class="note">Free to join. Educational content only.</p>
-<h2>What you will learn</h2>
-<ul class="l">
-<li>Stock market basics for beginners</li>
-<li>How Nifty and BankNifty move</li>
-<li>Options concepts: calls, puts, premium and expiry</li>
-<li>Risk management and trading discipline</li>
-</ul>
-<div class="disc"><b>Disclaimer:</b> Educational content only, not investment advice. We are not SEBI-registered. Trading involves risk of loss and no profit is guaranteed.</div>
-<footer>© Stock Advisor Group. All rights reserved.</footer>
-</main>
+<body class="bg-brand-dark text-slate-100 font-sans antialiased selection:bg-brand-telegram selection:text-white pb-10 sm:pb-12">
+
+    <!-- Subtle Top Compliance Banner -->
+    <div class="bg-slate-900/90 border-b border-slate-800 py-1.5 px-4 text-center">
+        <p class="text-[11px] sm:text-xs text-slate-400 tracking-wide">
+            📊 <span class="text-slate-200 font-medium">100% Educational Community</span> • Chart Analysis & Market Learning Only
+        </p>
+    </div>
+
+    <!-- Main Container (Mobile-First Centered Layout) -->
+    <main class="max-w-lg mx-auto px-4 pt-6 sm:pt-10">
+
+        <!-- HERO SECTION (Above the Fold - High Conversion & Compliant) -->
+        <section class="relative bg-gradient-to-b from-brand-card to-[#091120] border border-slate-800/90 rounded-3xl p-6 sm:p-8 shadow-2xl text-center overflow-hidden">
+            
+            <!-- Subtle Background Glow -->
+            <div class="absolute -top-24 left-1/2 -translate-x-1/2 w-64 h-64 bg-brand-telegram/15 rounded-full blur-3xl pointer-events-none"></div>
+
+            <!-- Profile / Channel Logo with Verified Badge -->
+            <div class="relative inline-block mb-4">
+                <div class="w-24 h-24 sm:w-28 sm:h-28 rounded-full p-1 bg-gradient-to-tr from-brand-emerald via-brand-telegram to-brand-gold shadow-lg mx-auto">
+                    <img 
+                        src="https://iili.io/oqzmVee.jpg" 
+                        alt="HAJI SALMAN MEMON Official Logo" 
+                        class="w-full h-full object-cover rounded-full bg-slate-900"
+                        onerror="this.onerror=null; this.src='https://placehold.co/200x200/0D172A/10B981?text=HSM';"
+                    >
+                </div>
+                <!-- Verified Checkmark Icon -->
+                <div class="absolute bottom-1 right-1 bg-brand-telegram text-white rounded-full p-1.5 border-2 border-brand-card shadow-md" title="Official Educational Channel">
+                    <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 20 20">
+                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                    </svg>
+                </div>
+            </div>
+
+            <!-- Channel Name -->
+            <h1 class="text-xl sm:text-2xl font-extrabold tracking-tight text-white mb-1.5">
+                𝗛𝗔𝗝𝗜 𝗦𝗔𝗟𝗠𝗔𝗡 𝗠𝗘𝗠𝗢𝗡
+            </h1>
+
+            <!-- Trust Pill / Community Tag -->
+            <div class="inline-flex items-center gap-1.5 bg-emerald-500/10 border border-emerald-500/25 text-emerald-400 text-xs font-medium px-3 py-1 rounded-full mb-5">
+                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+                <span>Free Educational Channel • Daily Market Insights</span>
+            </div>
+
+            <!-- Meta-Compliant Headline -->
+            <h2 class="text-2xl sm:text-3xl font-bold text-white leading-snug mb-3">
+                Learn Stock Market <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-cyan-400">Price Action</span> & Daily Chart Analysis
+            </h2>
+
+            <!-- Sub-headline (Educational Framing) -->
+            <p class="text-sm sm:text-base text-slate-300 leading-relaxed mb-6">
+                Understand Nifty & BankNifty technical structures, key support-resistance zones, and disciplined risk management—absolutely free on Telegram.
+            </p>
+
+            <!-- Primary High-Contrast CTA Button -->
+            <a 
+                href="https://t.me/+wA0okFZM2-U4MzZl" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                class="group relative flex items-center justify-center gap-3 w-full bg-gradient-to-r from-[#229ED9] to-[#1A8CD8] hover:from-[#1E90C7] hover:to-[#157AB8] text-white font-bold text-base sm:text-lg py-4 px-6 rounded-2xl shadow-[0_0_25px_rgba(34,158,217,0.4)] transition-all duration-200 active:scale-[0.98]"
+            >
+                <!-- Telegram SVG Icon -->
+                <svg class="w-6 h-6 fill-current transition-transform duration-200 group-hover:scale-110" viewBox="0 0 24 24">
+                    <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+                </svg>
+                <span>JOIN FREE TELEGRAM CHANNEL</span>
+            </a>
+
+            <!-- Micro Trust Indicators below CTA -->
+            <div class="mt-4 flex items-center justify-center gap-4 text-xs text-slate-400">
+                <span class="flex items-center gap-1">
+                    <svg class="w-4 h-4 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                    Free Access
+                </span>
+                <span class="flex items-center gap-1">
+                    <svg class="w-4 h-4 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                    No Spam
+                </span>
+                <span class="flex items-center gap-1">
+                    <svg class="w-4 h-4 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                    Educational Only
+                </span>
+            </div>
+        </section>
+
+        <!-- WHAT YOU WILL LEARN INSIDE (Educational Value Cards) -->
+        <section class="mt-8">
+            <div class="text-center mb-5">
+                <span class="text-xs font-semibold uppercase tracking-wider text-emerald-400">Inside The Community</span>
+                <h3 class="text-xl font-bold text-white mt-1">What You Will Learn Daily</h3>
+            </div>
+
+            <div class="space-y-3.5">
+                <!-- Card 1 -->
+                <div class="bg-brand-card border border-slate-800/80 rounded-2xl p-4 flex items-start gap-4 transition hover:border-slate-700">
+                    <div class="w-11 h-11 rounded-xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center shrink-0 text-emerald-400">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 12l3-3 3 3 4-4M8 21l4-4 4 4M3 4h18M4 4h16v12a1 1 0 01-1 1H5a1 1 0 01-1-1V4z"></path>
+                        </svg>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-white text-base">Nifty & BankNifty Chart Levels</h4>
+                        <p class="text-xs sm:text-sm text-slate-400 mt-1 leading-relaxed">
+                            Daily technical breakdown of major indices, support & resistance zones, and trend structure for educational study.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-brand-card border border-slate-800/80 rounded-2xl p-4 flex items-start gap-4 transition hover:border-slate-700">
+                    <div class="w-11 h-11 rounded-xl bg-cyan-500/10 border border-cyan-500/20 flex items-center justify-center shrink-0 text-cyan-400">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path>
+                        </svg>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-white text-base">Price Action & Breakout Concepts</h4>
+                        <p class="text-xs sm:text-sm text-slate-400 mt-1 leading-relaxed">
+                            Learn how institutional volume, chart patterns, and candlestick formations behave in live market conditions.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-brand-card border border-slate-800/80 rounded-2xl p-4 flex items-start gap-4 transition hover:border-slate-700">
+                    <div class="w-11 h-11 rounded-xl bg-amber-500/10 border border-amber-500/20 flex items-center justify-center shrink-0 text-amber-400">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
+                        </svg>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-white text-base">Risk Management & Psychology</h4>
+                        <p class="text-xs sm:text-sm text-slate-400 mt-1 leading-relaxed">
+                            Master position sizing, capital preservation rules, and emotional discipline essential for every market learner.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="bg-brand-card border border-slate-800/80 rounded-2xl p-4 flex items-start gap-4 transition hover:border-slate-700">
+                    <div class="w-11 h-11 rounded-xl bg-purple-500/10 border border-purple-500/20 flex items-center justify-center shrink-0 text-purple-400">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-white text-base">Pre-Market & Post-Market Updates</h4>
+                        <p class="text-xs sm:text-sm text-slate-400 mt-1 leading-relaxed">
+                            Stay informed with global market cues, FII/DII data summaries, and end-of-day chart reviews.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SIMPLE 3-STEP JOIN GUIDE -->
+        <section class="mt-8 bg-brand-card/70 border border-slate-800/80 rounded-3xl p-6">
+            <h3 class="text-lg font-bold text-white text-center mb-5">How to Join in 10 Seconds</h3>
+            
+            <div class="grid grid-cols-3 gap-2 text-center relative">
+                <!-- Step 1 -->
+                <div class="flex flex-col items-center">
+                    <div class="w-9 h-9 rounded-full bg-brand-telegram/20 border border-brand-telegram text-brand-telegram font-bold text-sm flex items-center justify-center mb-2">
+                        1
+                    </div>
+                    <p class="text-xs font-semibold text-white">Tap Button</p>
+                    <p class="text-[11px] text-slate-400 mt-0.5">Click the Join button below</p>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="flex flex-col items-center">
+                    <div class="w-9 h-9 rounded-full bg-brand-telegram/20 border border-brand-telegram text-brand-telegram font-bold text-sm flex items-center justify-center mb-2">
+                        2
+                    </div>
+                    <p class="text-xs font-semibold text-white">Open App</p>
+                    <p class="text-[11px] text-slate-400 mt-0.5">Redirects to Telegram app</p>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="flex flex-col items-center">
+                    <div class="w-9 h-9 rounded-full bg-emerald-500/20 border border-emerald-500 text-emerald-400 font-bold text-sm flex items-center justify-center mb-2">
+                        3
+                    </div>
+                    <p class="text-xs font-semibold text-white">Click "Join"</p>
+                    <p class="text-[11px] text-slate-400 mt-0.5">Start learning daily for free</p>
+                </div>
+            </div>
+
+            <!-- Secondary CTA inside Step Box -->
+            <div class="mt-6">
+                <a 
+                    href="https://t.me/+wA0okFZM2-U4MzZl" 
+                    target="_blank" 
+                    rel="noopener noreferrer"
+                    class="flex items-center justify-center gap-2 w-full bg-slate-800 hover:bg-slate-700 border border-slate-700 text-white font-semibold text-sm py-3.5 px-5 rounded-xl transition"
+                >
+                    <span>Open Telegram Channel</span>
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                </a>
+            </div>
+        </section>
+
+        <!-- MANDATORY META ADS & SEBI COMPLIANCE DISCLAIMER FOOTER -->
+        <footer class="mt-8 pt-6 border-t border-slate-800/80 text-center">
+            <div class="bg-slate-900/70 border border-slate-800/80 rounded-2xl p-4 text-left mb-5">
+                <p class="text-[11px] font-bold uppercase tracking-wider text-amber-400 mb-1.5 flex items-center gap-1.5">
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path></svg>
+                    Important Regulatory & Risk Disclaimer
+                </p>
+                <p class="text-[11px] text-slate-400 leading-relaxed">
+                    <strong>Educational Purpose Only:</strong> All charts, analysis, and market discussions shared on the <strong>HAJI SALMAN MEMON</strong> Telegram channel are strictly for educational and informational purposes. We are <strong>NOT a SEBI-registered</strong> investment advisor or research analyst. We do not provide guaranteed returns, fixed profits, or financial advisory services. Trading and investing in the stock market involve substantial market risk. Please consult a certified financial advisor before making any investment decisions.
+                </p>
+            </div>
+
+            <!-- Policy Links (Triggers Modals for Meta Ads Compliance) -->
+            <div class="flex items-center justify-center gap-4 text-xs text-slate-400 mb-3">
+                <button type="button" onclick="openModal('privacyModal')" class="hover:text-white underline underline-offset-4 transition cursor-pointer">
+                    Privacy Policy
+                </button>
+                <span>•</span>
+                <button type="button" onclick="openModal('termsModal')" class="hover:text-white underline underline-offset-4 transition cursor-pointer">
+                    Terms of Use
+                </button>
+                <span>•</span>
+                <button type="button" onclick="openModal('disclaimerModal')" class="hover:text-white underline underline-offset-4 transition cursor-pointer">
+                    Full Disclaimer
+                </button>
+            </div>
+
+            <p class="text-[11px] text-slate-500">
+                © <span id="currentYear"></span> HAJI SALMAN MEMON. All Rights Reserved.
+            </p>
+
+            <!-- Agency Attribution Link -->
+            <div class="mt-3 pt-3 border-t border-slate-800/50">
+                <a 
+                    href="https://t.me/+3XoqJNLxYHswNTc1" 
+                    target="_blank" 
+                    rel="noopener noreferrer" 
+                    class="inline-flex items-center gap-1.5 text-[11px] text-slate-400 hover:text-brand-telegram transition-colors"
+                >
+                    <span>Promoted By</span>
+                    <span class="font-semibold text-slate-300 underline underline-offset-2">AD BUILD AGENCY</span>
+                </a>
+            </div>
+        </footer>
+
+    </main>
+
+    <!-- MODALS FOR PRIVACY POLICY, TERMS & FULL DISCLAIMER (Meta Ads Trust Boost) -->
+    <!-- Privacy Policy Modal -->
+    <div id="privacyModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-sm p-4" onclick="closeModalOnBackdrop(event, 'privacyModal')">
+        <div class="bg-brand-card border border-slate-700 rounded-2xl max-w-md w-full p-6 shadow-2xl max-h-[80vh] overflow-y-auto">
+            <div class="flex items-center justify-between border-b border-slate-800 pb-3 mb-4">
+                <h3 class="text-lg font-bold text-white">Privacy Policy</h3>
+                <button type="button" onclick="closeModal('privacyModal')" class="text-slate-400 hover:text-white p-1">✕</button>
+            </div>
+            <div class="text-xs text-slate-300 space-y-3 leading-relaxed">
+                <p><strong>HAJI SALMAN MEMON</strong> respects your privacy and is committed to protecting any information related to your visit to this landing page.</p>
+                <p><strong>Information Collection:</strong> This landing page does not collect, store, or sell personal identification data such as phone numbers, bank details, or addresses. Clicking the "Join" button redirects you directly to the official Telegram application.</p>
+                <p><strong>Third-Party Services:</strong> When you join our Telegram channel, your usage is governed by Telegram's official Privacy Policy and Terms of Service. We may use standard analytics or advertising pixels (such as Meta Pixel) solely to measure page performance and ad delivery effectiveness.</p>
+                <p><strong>Contact:</strong> For any queries regarding educational content, you may reach out via the official Telegram channel admin link.</p>
+            </div>
+            <button type="button" onclick="closeModal('privacyModal')" class="mt-5 w-full bg-slate-800 hover:bg-slate-700 text-white text-xs font-semibold py-2.5 rounded-xl">Close</button>
+        </div>
+    </div>
+
+    <!-- Terms of Use Modal -->
+    <div id="termsModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-sm p-4" onclick="closeModalOnBackdrop(event, 'termsModal')">
+        <div class="bg-brand-card border border-slate-700 rounded-2xl max-w-md w-full p-6 shadow-2xl max-h-[80vh] overflow-y-auto">
+            <div class="flex items-center justify-between border-b border-slate-800 pb-3 mb-4">
+                <h3 class="text-lg font-bold text-white">Terms of Use</h3>
+                <button type="button" onclick="closeModal('termsModal')" class="text-slate-400 hover:text-white p-1">✕</button>
+            </div>
+            <div class="text-xs text-slate-300 space-y-3 leading-relaxed">
+                <p>By accessing this website and joining the <strong>HAJI SALMAN MEMON</strong> Telegram channel, you agree to the following terms:</p>
+                <p>1. <strong>Educational Scope:</strong> All content, chart markups, and technical observations are shared strictly for learning technical analysis and market behavior.</p>
+                <p>2. <strong>No Financial Liability:</strong> Neither HAJI SALMAN MEMON nor its administrators shall be held responsible for any financial profit or loss incurred by individuals acting upon educational discussions.</p>
+                <p>3. <strong>Independent Decision Making:</strong> Users are solely responsible for their own trading and investment decisions.</p>
+            </div>
+            <button type="button" onclick="closeModal('termsModal')" class="mt-5 w-full bg-slate-800 hover:bg-slate-700 text-white text-xs font-semibold py-2.5 rounded-xl">Close</button>
+        </div>
+    </div>
+
+    <!-- Full Disclaimer Modal -->
+    <div id="disclaimerModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-sm p-4" onclick="closeModalOnBackdrop(event, 'disclaimerModal')">
+        <div class="bg-brand-card border border-slate-700 rounded-2xl max-w-md w-full p-6 shadow-2xl max-h-[80vh] overflow-y-auto">
+            <div class="flex items-center justify-between border-b border-slate-800 pb-3 mb-4">
+                <h3 class="text-lg font-bold text-amber-400">SEBI & Financial Risk Disclaimer</h3>
+                <button type="button" onclick="closeModal('disclaimerModal')" class="text-slate-400 hover:text-white p-1">✕</button>
+            </div>
+            <div class="text-xs text-slate-300 space-y-3 leading-relaxed">
+                <p><strong>Non-SEBI Registered Entity:</strong> HAJI SALMAN MEMON is an educational community and is NOT registered with the Securities and Exchange Board of India (SEBI) as an Investment Advisor or Research Analyst.</p>
+                <p><strong>Market Risk Warning:</strong> Investments and trading in equities, futures, and options are subject to high market risks. Past chart performance or historical case studies do not guarantee future results.</p>
+                <p><strong>No Tip/Call Guarantees:</strong> We do not offer assured returns, profit-sharing schemes, or account management services. Beware of impersonators using our name or logo.</p>
+            </div>
+            <button type="button" onclick="closeModal('disclaimerModal')" class="mt-5 w-full bg-slate-800 hover:bg-slate-700 text-white text-xs font-semibold py-2.5 rounded-xl">I Understand</button>
+        </div>
+    </div>
+
+    <!-- JavaScript for Year & Modal Handling -->
+    <script>
+        // Set dynamic copyright year
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+        // Open Modal
+        function openModal(modalId) {
+            const modal = document.getElementById(modalId);
+            if (modal) {
+                modal.classList.remove('hidden');
+                modal.classList.add('flex');
+                document.body.style.overflow = 'hidden';
+            }
+        }
+
+        // Close Modal
+        function closeModal(modalId) {
+            const modal = document.getElementById(modalId);
+            if (modal) {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+                document.body.style.overflow = '';
+            }
+        }
+
+        // Close Modal when clicking outside the card
+        function closeModalOnBackdrop(event, modalId) {
+            if (event.target.id === modalId) {
+                closeModal(modalId);
+            }
+        }
+
+        // Close Modals on Escape key press
+        document.addEventListener('keydown', function(event) {
+            if (event.key === 'Escape') {
+                ['privacyModal', 'termsModal', 'disclaimerModal'].forEach(closeModal);
+            }
+        });
+    </script>
 </body>
+  
 </html>
